@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tip Splitter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Tip Splitter</h1>
+    <form id="form">
+      <label>Bill <input name="bill" type="number" min="0" step="0.01" value="100"></label>
+      <label>Tip % <input name="tip" type="number" min="0" value="10"></label>
+      <label>People <input name="people" type="number" min="1" step="1" value="2"></label>
+    </form>
+    <p id="result" aria-live="polite"></p>
+    <footer>Version: __VERSION__</footer>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
